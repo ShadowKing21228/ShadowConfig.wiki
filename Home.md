@@ -15,4 +15,5 @@ ShadowConfig supports multiple configuration formats.
 |TOML            |.toml           |[toml.io](toml.io/en)|
 |YAML            |.yaml           |[yaml.org](yaml.org)|
 
+**Image exmaple of formats:**
 ![200](https://files.catbox.moe/05jrlk.png)
