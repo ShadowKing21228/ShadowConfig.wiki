@@ -10,10 +10,10 @@ ShadowConfig supports multiple configuration formats.
 
 |Formats         |Extension       | Site about |
 |----------------|----------------|------------|
-|JSON            |.json           |[json.org](json.org/json-en)|
-|JSONC           |.jsonc          |[jsonc.org](jsonc.org)|
-|TOML            |.toml           |[toml.io](toml.io/en)|
-|YAML            |.yaml           |[yaml.org](yaml.org)|
+|JSON            |.json           |<https://json.org/json-en>|
+|JSONC           |.jsonc          |<https://jsonc.org>|
+|TOML            |.toml           |<https://toml.io/en>|
+|YAML            |.yaml           |<https://yaml.org>|
 
 **Image exmaple of formats:**
 ![200](https://files.catbox.moe/05jrlk.png)
