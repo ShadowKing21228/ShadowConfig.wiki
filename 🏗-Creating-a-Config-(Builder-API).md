@@ -78,3 +78,9 @@ public class RandomConfig
     public RandomConfig() {}
 }
 ```
+
+## Annotation
+
+In the previous example you can see _@ConfigComment_ annotation, is used in mod for creating comment where it need.
+
+Of all formats, **_json_** is only what don`t support comments by his syntax - remaining formats will be work correctly.
