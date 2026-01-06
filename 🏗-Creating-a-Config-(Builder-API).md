@@ -23,7 +23,8 @@ var commonRandomConfig = (SCJsonConfig<RandomConfig>) SCJsonConfig.Builder.build
                         .build();
 ```
 
-Required data for Config:
+
+**Required data for Config:**
 
 ```Class<T> clazz``` - What a class type use to deserialize from files,
 
@@ -31,7 +32,8 @@ Required data for Config:
 
 ```String modId``` - Config name, you can put any String for this, or ModId of your mod; 
 
-Optional data for Config:
+
+**Optional data for Config:**
 
 ```ConfigSide side``` - Side of client-server interaction, the config will throw an error when used on the opposite side of the interaction (except for initialization, it will be canceled). Default: ConfigSide.COMMON,
 
@@ -40,8 +42,15 @@ Optional data for Config:
 ```ObjectMapper mapper``` - ObjectMapper (Jackson) used for interaction with your config. Each config have his own mapper, but you will insert your own mapper, also you can take default mapper from ShadowConfig.getDeafult*Mapper, additionally configure him and insert in builder.
 
 Basic process after creating config is a init() method, what:
--Create paths
-Create file and write it, if file is absent
+
+- Create paths;
+- Create file and write it, if file is absent;
+- Else try to migrate file to new version, or restore integrity;
+- Read file to currentConfig object;
+
+After that you gain full config with file, default value what used to create config, and current value deserialized from file.
+ 
+## Config class
 
 RandomConfig class is any of "Config Class" you can create. I **recommend to create class**, not record, for Annotations use to fields.
 
