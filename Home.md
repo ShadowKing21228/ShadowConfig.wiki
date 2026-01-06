@@ -14,3 +14,5 @@ ShadowConfig supports multiple configuration formats.
 |JSONC           |.jsonc          |[jsonc.org](jsonc.org)|
 |TOML            |.toml           |[toml.io](toml.io/en)|
 |YAML            |.yaml           |[yaml.org](yaml.org)|
+
+![200](https://files.catbox.moe/05jrlk.png)
